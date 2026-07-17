@@ -1,0 +1,637 @@
+The key components of Spring Boot are listed below:
+
+Spring Boot starters
+Auto-configuration
+Spring Boot Actuator
+Spring Boot CLI
+Embedded Servers
+
+
+------------------------------------------------
+
+@SpringBootApplication = @Configuration + @EnableAutoConfiguration + @ComponentScan 
+
+
+-------------------------------------------------
+
+Spring Initializer is a tool that helps us to create skeleton of spring boot project or project structure by providing a maven or gradle file to build the application. It set up the framework from scratch.
+
+
+--------------
+
+ Most used CLI commands are:
+
+-run
+-test
+-jar
+-war
+--init
+-help
+
+-----------------------------------------
+some basic annotations in spring boot 
+
+1. @springBootApplication 
+2. @Configuration
+3. @component
+4. @RestController
+5. @RequestMapping 
+
+
+------------------------------------------
+
+ Can we disable the default web server in the Spring Boot application?
+
+we need to set the server.port property to "-1" in the application's application.properties file.
+
+--------------------------------------
+How to disable a specific auto-configuration class?
+
+we can use the @EnableAutoConfiguration annotation with the " exclude" attribute.
+
+---------------
+
+Spring Data is a powerful framework that can be used to develop data-oriented applications. It aims to simplify the development of data-centric applications by offering abstractions, utilities, and integration with various data sources.
+
+--------------------------------------------
+
+Bean wiring is a mechanism in Spring that is used to manage the dependencies between beans. It allows Spring to inject collaborating beans into each other. There are two types of Bean Wiring:
+
+Autowiring
+Manual wiring
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+----------------------------------------------------------------------------------------
+SELECT, WHERE, AND, OR, NOT, ORDER BY, INSERT INTO, NULL VALUE , 
+
+
+UPDATE, DELETE, LIMIT, MIN AND MAX, COUNT, AVG, SUM, 
+
+LIKE, Wildcard, IN, BETWEEN, Aliases,
+
+ Joins, INNER JOIN, LEFT JOIN, CROSS JOIN, self join, 
+
+GROUP BY, HAVING, EXISTS, ANY, ALL, INSERT SELECT, CASE, NULL FUNCTIONS, COMMENTS, operators
+
+
+1. SELECT: used to select data from  database .
+           1. SELECT column1, column2, ...
+              FROM table_name;
+           2. SELECT * FROM table_name;
+           3. SElECT CustomerName, City, Country FROM               Customer;
+           4. SELECT * FROM Customers; => all data               displayed
+           5. SELECT DISTINCT => used to only distinct                  values
+           6. SElECT DISTICT Country FROM Customer: =>                   remove dulicates and return data
+           7. SELECT COUNT(DISTINCT Country) FROM               Customer.
+           8. 
+2 WHERE: used to filter the items 
+         1. SELECT column1, column2, ...
+            FROM table_name
+            WHERE condition;
+         2. SELECT * FROM Customer 
+            WHERE Country = 'Mexico';
+         3. SELECT * FROM Customers
+            WHERE CustomerID = 1;
+
+
+3. AND, OR, NOT => 
+         1. AND Syntax
+            SELECT column1, column2, ...
+            FROM table_name
+            WHERE condition1 AND condition2 AND condition3             ...;
+
+         2. OR Syntax
+            SELECT column1, column2, ...
+            FROM table_name
+            WHERE condition1 OR condition2 OR condition3             ...;
+
+         3. NOT Syntax
+            SELECT column1, column2, ...
+            FROM table_name
+            WHERE NOT condition;
+         
+         4. SELECT * FROM Customers
+            WHERE Country = 'Germany' AND City = 'Berlin';
+  
+         5. SELECT * FROM Customers
+            WHERE City = 'Berlin' OR City = 'Stuttgart';
+
+         6. SELECT * FROM Customers
+            WHERE NOT Country = 'Germany';
+    
+         7. SELECT * FROM Customers
+            WHERE Country = 'Germany' AND (City = 'Berlin'             OR City = 'Stuttgart');
+4. ORDER BY => 
+          1. SELECT column1, column2, ...
+             FROM table_name
+             ORDER BY column1, column2, ... ASC|DESC; 
+          2. SELECT * FROM Customers
+             ORDER BY Country;
+
+          3. SELECT * FROM Customers
+             ORDER BY Country DESC;
+
+          4. SELECT * FROM Customers
+             ORDER BY Country, CustomerName;
+
+          5. SELECT * FROM Customers
+             ORDER BY Country ASC, CustomerName DESC;
+
+5. INSERT INTO => both the column names and the values to                   be inserted.
+ 
+  1. INSERT INTO table_name (column1, column2, column3,..)
+  VALUES (value1, value2, value3, ...);
+
+  2. INSERT INTO table_name
+     VALUES (value1, value2, value3, ...);
+  3. INSERT INTO Customers (CustomerName, ContactName,      Address, City, PostalCode, Country)
+     VALUES ('Cardinal', 'Tom B. Erichsen', 'Skagen 21',      'Stavanger', '4006', 'Norway');
+
+6. NULL => (IS NULL, IS NOT NULL)
+  1. SELECT column_names
+     FROM table_name
+     WHERE column_name IS NULL;
+
+   2. SELECT column_names
+      FROM table_name
+      WHERE column_name IS NOT NULL;
+
+   3. SELECT CustomerName, ContactName, Address
+      FROM Customers
+      WHERE Address IS NULL;
+
+   4. SELECT CustomerName, ContactName, Address
+      FROM Customers
+      WHERE Address IS NOT NULL;
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sure, here is an extended list of MySQL operations. Note that some of these operations might be less commonly used but are still part of the MySQL functionality. 
+
+1. **SELECT** - extracts data from a database
+2. **UPDATE** - updates data in a database
+3. **DELETE** - deletes data from a database
+4. **INSERT INTO** - inserts new data into a database
+5. **CREATE DATABASE** - creates a new database
+6. **ALTER DATABASE** - modifies a database
+7. **CREATE TABLE** - creates a new table
+8. **ALTER TABLE** - modifies a table
+9. **DROP TABLE** - deletes a table
+10. **CREATE INDEX** - creates an index (search key)
+11. **DROP INDEX** - deletes an index
+12. **TRUNCATE TABLE** - deletes all data in a table, but not the table itself
+13. **RENAME TABLE** - renames a table
+14. **CREATE VIEW** - creates a view based on the result set of a SELECT statement
+15. **DROP VIEW** - deletes a view
+16. **CREATE PROCEDURE** - creates a stored procedure
+17. **DROP PROCEDURE** - deletes a stored procedure
+18. **CREATE FUNCTION** - creates a function
+19. **DROP FUNCTION** - deletes a function
+20. **GRANT** - gives a user access privileges to a database
+21. **REVOKE** - removes access privileges from a user
+22. **LOCK TABLES** - locks tables for a specific user
+23. **UNLOCK TABLES** - unlocks tables
+24. **DESCRIBE** - provides information about a table's columns
+25. **SHOW TABLES** - lists all tables in a database
+26. **SHOW DATABASES** - lists all databases on the server
+27. **SHOW COLUMNS** - shows columns from a table
+28. **SHOW INDEX** - shows indexes from a table
+29. **SHOW CREATE TABLE** - shows the CREATE TABLE statement that creates a given table
+30. **SHOW CREATE DATABASE** - shows the CREATE DATABASE statement that creates a given database
+31. **SHOW PROCESSLIST** - shows a list of currently active processes
+32. **SHOW STATUS** - shows the server status information
+33. **SHOW VARIABLES** - shows the server system variables
+34. **SHOW WARNINGS** - shows the warnings generated by the last statement
+35. **SHOW ERRORS** - shows the errors generated by the last statement
+36. **SHOW ENGINE STATUS** - shows status information about a storage engine
+37. **SHOW PRIVILEGES** - shows the list of system privileges
+38. **SHOW GRANTS** - shows the access privileges granted to a user
+39. **SHOW MASTER STATUS** - shows the status of the binary log
+40. **SHOW SLAVE STATUS** - shows the status of the replication slave
+41. **SHOW BINLOG EVENTS** - shows the events in the binary log
+42. **SHOW RELAYLOG EVENTS** - shows the events in the relay log
+43. **SHOW OPEN TABLES** - shows the tables that are currently open
+44. **SHOW TABLE STATUS** - shows the status information for tables
+45. **SHOW PLUGINS** - shows the installed server plugins
+46. **SHOW AUTHORS** - shows the authors of the server and its plugins
+47. **SHOW CHARSET** - shows the available character sets
+48. **SHOW COLLATION** - shows the available collations
+49. **SHOW ENGINES** - shows the available storage engines
+50. **SHOW FUNCTION STATUS** - shows the status of stored functions
+51. **SHOW PROCEDURE STATUS** - shows the status of stored procedures
+52. **SHOW EVENTS** - shows the events in the event scheduler
+53. **SHOW FULL TABLES** - shows a list of tables with their type
+54. **SHOW FULL COLUMNS** - shows full column information for a table
+55. **SHOW KEYS** - shows the keys for a table
+56. **USE** - selects a database to work with
+57. **ANALYZE TABLE** - analyzes and stores the key distribution for a table
+58. **OPTIMIZE TABLE** - reclaims the unused space and defragment the data file
+59. **REPAIR TABLE** - repairs a possibly corrupted table
+60. **CHECK TABLE** - checks a table for errors
+61. **BACKUP TABLE** - creates a backup of a table
+62. **RESTORE TABLE** - restores a table from a backup
+63. **FLUSH** - clears or reloads various internal caches and buffers
+64. **RESET** - resets certain server status variables and logs
+65. **PURGE BINARY LOGS** - deletes binary logs
+66. **RESET MASTER** - deletes all binary log files and resets the binary log index file
+67. **RESET SLAVE** - resets the replication slave configuration
+68. **START SLAVE** - starts the replication slave
+69. **STOP SLAVE** - stops the replication slave
+70. **KILL** - terminates a specific MySQL thread
+71. **BEGIN** - starts a transaction
+72. **COMMIT** - commits the current transaction
+73. **ROLLBACK** - rolls back the current transaction
+74. **SAVEPOINT** - sets a savepoint within a transaction
+75. **RELEASE SAVEPOINT** - removes a savepoint
+76. **ROLLBACK TO SAVEPOINT** - rolls back a transaction to a savepoint
+77. **SET TRANSACTION** - sets the characteristics of the current transaction
+78. **SET AUTOCOMMIT** - enables or disables the automatic commit of transactions
+79. **LOCK INSTANCE FOR BACKUP** - locks the instance to perform a backup
+80. **UNLOCK INSTANCE** - unlocks the instance after a backup
+81. **CACHE INDEX** - caches index pages for a table
+82. **LOAD INDEX INTO CACHE** - loads index pages into the cache
+83. **RESET QUERY CACHE** - clears the query cache
+84. **SET** - sets a variable
+85. **SET GLOBAL** - sets a global variable
+86. **SET SESSION** - sets a session variable
+87. **PREPARE** - prepares an SQL statement for execution
+88. **EXECUTE** - executes a prepared SQL statement
+89. **DEALLOCATE PREPARE** - deallocates a prepared SQL statement
+90. **HANDLER** - provides direct access to storage engine operations
+91. **HELP** - displays help information
+92. **LOAD DATA INFILE** - loads data from a file into a table
+93. **LOAD XML INFILE** - loads XML data from a file into a table
+94. **SELECT INTO OUTFILE** - writes the result set to a file
+95. **SELECT INTO DUMPFILE** - writes the result set to a binary file
+96. **DO** - executes one or more SQL statements
+97. **CALL** - calls a stored procedure
+98. **BINLOG** - displays the contents of the binary log
+99. **INSTALL PLUGIN** - installs a server plugin
+100. **UNINSTALL PLUGIN** - uninstalls a server plugin
+101. **ANALYZE** - analyzes a statement without executing it
+102. **SHOW WARNINGS** - shows warnings after executing a statement
+103. **SHOW ERRORS** - shows errors after executing a statement
+104. **SHOW COUNT(*) ERRORS** - shows the count of errors
+105. **SHOW COUNT(*) WARNINGS** - shows the count of warnings
+106. **SHOW CREATE VIEW** - shows the CREATE VIEW statement that creates a given view
+107. **SHOW CREATE PROCEDURE** - shows the CREATE PROCEDURE statement that creates a given procedure
+108. **SHOW CREATE FUNCTION** - shows the CREATE FUNCTION statement that creates a given function
+109. **SHOW CREATE EVENT** - shows the CREATE EVENT statement that creates a given event
+110. **SHOW CREATE TRIGGER** - shows the CREATE TRIGGER statement that creates a given trigger
+111. **SHOW CREATE USER** - shows the CREATE USER statement that creates a given user
+112. **SHOW CREATE TABLESPACE** - shows the CREATE TABLESPACE statement that creates a given tablespace
+113. **SHOW CREATE SEQUENCE** - shows the CREATE SEQUENCE statement that creates a given sequence
+114. **SHOW EVENTS** - shows the events in the event scheduler
+115. **SHOW CHARACTER SET** - shows the available character sets
+116. **SHOW COLLATION** - shows the available collations
+117. **SHOW CONTRIBUTORS** - shows the contributors to the MySQL server
+118. **SHOW ENGINES** - shows the available storage engines
+119. **SHOW ERRORS** - shows the errors generated by the last statement
+120. **SHOW PRIVILEGES** - shows the list of system privileges
+121. **SHOW PROFILES** - shows the query profiling information
+122. **SHOW PROFILE** - shows the details of a specific query profile
+123. **SHOW SLAVE HOSTS** - shows the list of replication slaves
+124. **SHOW SLAVE STATUS** - shows the status of the replication slave
+125. **SHOW TRIGGERS** - shows the triggers for a table
+126. **SHOW WARNINGS** - shows the warnings generated by the last statement
+127. **REPAIR TABLE** - repairs a possibly corrupted table
+128. **OPTIMIZE TABLE** - reclaims the unused space and defragment the data file
+129. **ANALYZE TABLE** - analyzes and stores the key distribution for a table
+130. **CHECK TABLE** - checks a table for errors
+131. **BACKUP TABLE** - creates a backup of a
+
+ table
+132. **RESTORE TABLE** - restores a table from a backup
+133. **ALTER TABLESPACE** - modifies a tablespace
+134. **DROP TABLESPACE** - deletes a tablespace
+135. **CREATE TABLESPACE** - creates a new tablespace
+136. **CREATE TRIGGER** - creates a trigger
+137. **DROP TRIGGER** - deletes a trigger
+138. **CREATE EVENT** - creates an event
+139. **DROP EVENT** - deletes an event
+140. **ALTER EVENT** - modifies an event
+141. **RENAME EVENT** - renames an event
+142. **ALTER SERVER** - modifies a server
+143. **CREATE SERVER** - creates a server
+144. **DROP SERVER** - deletes a server
+145. **ALTER USER** - modifies a user account
+146. **CREATE USER** - creates a new user account
+147. **DROP USER** - deletes a user account
+148. **RENAME USER** - renames a user account
+149. **SET PASSWORD** - sets a user password
+150. **CREATE ROLE** - creates a new role
+151. **DROP ROLE** - deletes a role
+152. **GRANT ROLE** - grants a role to a user
+153. **REVOKE ROLE** - revokes a role from a user
+154. **CREATE SPATIAL REFERENCE SYSTEM** - creates a new spatial reference system
+155. **DROP SPATIAL REFERENCE SYSTEM** - deletes a spatial reference system
+156. **CREATE SEQUENCE** - creates a new sequence
+157. **DROP SEQUENCE** - deletes a sequence
+158. **ALTER SEQUENCE** - modifies a sequence
+159. **CREATE RESOURCE GROUP** - creates a new resource group
+160. **DROP RESOURCE GROUP** - deletes a resource group
+161. **ALTER RESOURCE GROUP** - modifies a resource group
+162. **SET RESOURCE GROUP** - sets the resource group for the current session
+163. **SHOW RESOURCE GROUPS** - shows the resource groups
+164. **CREATE LOGFILE GROUP** - creates a new logfile group
+165. **ALTER LOGFILE GROUP** - modifies a logfile group
+166. **DROP LOGFILE GROUP** - deletes a logfile group
+167. **ALTER INSTANCE** - modifies the instance configuration
+168. **SHOW RELAYLOG EVENTS** - shows the events in the relay log
+169. **SHOW BINARY LOGS** - shows the binary logs
+170. **PURGE BINARY LOGS** - deletes binary logs
+171. **RESET MASTER** - deletes all binary log files and resets the binary log index file
+172. **RESET SLAVE** - resets the replication slave configuration
+173. **START SLAVE** - starts the replication slave
+174. **STOP SLAVE** - stops the replication slave
+175. **SHOW SLAVE HOSTS** - shows the list of replication slaves
+176. **SHOW SLAVE STATUS** - shows the status of the replication slave
+177. **SHOW BINLOG EVENTS** - shows the events in the binary log
+178. **SHOW REPLICA STATUS** - shows the status of the replication replica
+179. **SHOW MASTER STATUS** - shows the status of the binary log
+180. **SHOW BINLOGS** - shows the binary logs
+181. **RESET REPLICA** - resets the replication replica configuration
+182. **START REPLICA** - starts the replication replica
+183. **STOP REPLICA** - stops the replication replica
+184. **SHOW REPLICA HOSTS** - shows the list of replication replicas
+185. **SHOW REPLICA STATUS** - shows the status of the replication replica
+186. **SHOW AUTHORS** - shows the authors of the server and its plugins
+187. **SHOW CONTRIBUTORS** - shows the contributors to the MySQL server
+188. **SHOW PLUGINS** - shows the installed server plugins
+189. **INSTALL PLUGIN** - installs a server plugin
+190. **UNINSTALL PLUGIN** - uninstalls a server plugin
+191. **SHOW ENGINE STATUS** - shows status information about a storage engine
+192. **SHOW COUNT(*) ERRORS** - shows the count of errors
+193. **SHOW COUNT(*) WARNINGS** - shows the count of warnings
+194. **SHOW PROFILE** - shows the details of a specific query profile
+195. **SHOW PROFILES** - shows the query profiling information
+196. **ANALYZE** - analyzes a statement without executing it
+197. **CHECKSUM TABLE** - calculates the checksum for a table
+198. **CHECK TABLE** - checks a table for errors
+199. **OPTIMIZE TABLE** - reclaims the unused space and defragment the data file
+200. **REPAIR TABLE** - repairs a possibly corrupted table
+
+These operations cover a wide range of functionalities available in MySQL.
+
+
+--------------------------------------------------------------------------------
+
+class Solution {
+    public ListNode mergeTwoLists(ListNode list1, ListNode list2) {
+        ListNode dummy = new ListNode(-1);  // Dummy node
+        ListNode current = dummy;
+
+        while (list1 != null && list2 != null) {
+            if (list1.val < list2.val) {
+                current.next = list1;
+                list1 = list1.next;
+            } else {
+                current.next = list2;
+                list2 = list2.next;
+            }
+            current = current.next;
+        }
+
+        // Attach the remaining nodes
+        if (list1 != null) current.next = list1;
+        if (list2 != null) current.next = list2;
+
+        return dummy.next;
+    }
+}
+-------------------------------------------------------------------- 
+
+public class KthSmallestBST {
+    int count = 0;
+
+    public TreeNode kthSmallest(TreeNode root, int k) {
+        if (root == null) return null;
+        TreeNode left = kthSmallest(root.left, k);
+        if (left != null) return left;
+        count++;
+        if (count == k) return root;
+        return kthSmallest(root.right, k);
+    }
+
+    public static void main(String[] args) {
+        KthSmallestBST tree = new KthSmallestBST();
+        TreeNode root = new TreeNode(50);
+        root.left = new TreeNode(30);
+        root.right = new TreeNode(70);
+        root.left.left = new TreeNode(20);
+        root.left.right = new TreeNode(40);
+
+        TreeNode result = tree.kthSmallest(root, 2);
+        System.out.println("Kth smallest element: " + result.data);
+    }
+}
+------------------------------------------
+
+import java.util.ArrayList;
+
+public class MergeBST {
+    public void inorder(TreeNode node, ArrayList<Integer> list) {
+        if (node == null) return;
+        inorder(node.left, list);
+        list.add(node.data);
+        inorder(node.right, list);
+    }
+
+    public ArrayList<Integer> merge(ArrayList<Integer> list1, ArrayList<Integer> list2) {
+        ArrayList<Integer> mergedList = new ArrayList<>();
+        int i = 0, j = 0;
+        while (i < list1.size() && j < list2.size()) {
+            if (list1.get(i) < list2.get(j))
+                mergedList.add(list1.get(i++));
+            else
+                mergedList.add(list2.get(j++));
+        }
+        while (i < list1.size()) mergedList.add(list1.get(i++));
+        while (j < list2.size()) mergedList.add(list2.get(j++));
+        return mergedList;
+    }
+
+    public TreeNode sortedListToBST(ArrayList<Integer> list, int start, int end) {
+        if (start > end) return null;
+        int mid = (start + end) / 2;
+        TreeNode node = new TreeNode(list.get(mid));
+        node.left = sortedListToBST(list, start, mid - 1);
+        node.right = sortedListToBST(list, mid + 1, end);
+        return node;
+    }
+
+    public TreeNode mergeBSTs(TreeNode root1, TreeNode root2) {
+        ArrayList<Integer> list1 = new ArrayList<>();
+        ArrayList<Integer> list2 = new ArrayList<>();
+        inorder(root1, list1);
+        inorder(root2, list2);
+        ArrayList<Integer> mergedList = merge(list1, list2);
+        return sortedListToBST(mergedList, 0, mergedList.size() - 1);
+    }
+
+    public static void main(String[] args) {
+        MergeBST tree = new MergeBST();
+        TreeNode root1 = new TreeNode(3);
+        root1.left = new TreeNode(1);
+        root1.right = new TreeNode(5);
+
+        TreeNode root2 = new TreeNode(4);
+        root2.left = new TreeNode(2);
+        root2.right = new TreeNode(6);
+
+        TreeNode mergedRoot = tree.mergeBSTs(root1, root2);
+    }
+}
+
+--------------------------------------
+
+public class BSTMinMax {
+    public int findMin(TreeNode root) {
+        while (root.left != null)
+            root = root.left;
+        return root.data;
+    }
+
+    public int findMax(TreeNode root) {
+        while (root.right != null)
+            root = root.right;
+        return root.data;
+    }
+
+    public static void main(String[] args) {
+        BSTMinMax tree = new BSTMinMax();
+        TreeNode root = new TreeNode(50);
+        root.left = new TreeNode(30);
+        root.right = new TreeNode(70);
+        root.left.left = new TreeNode(20);
+        root.left.right = new TreeNode(40);
+
+        System.out.println("Min value: " + tree.findMin(root));
+        System.out.println("Max value: " + tree.findMax(root));
+    }
+}
+---------------------------------------------import java.util.LinkedList;
+import java.util.Queue;
+
+public class BinaryTreeLeftView {
+    TreeNode root;
+
+    public void leftView(TreeNode node) {
+        if (node == null) return;
+        Queue<TreeNode> queue = new LinkedList<>();
+        queue.add(node);
+
+        while (!queue.isEmpty()) {
+            int n = queue.size();
+
+            for (int i = 1; i <= n; i++) {
+                TreeNode temp = queue.poll();
+
+                if (i == 1) System.out.print(temp.data + " ");
+
+                if (temp.left != null) queue.add(temp.left);
+                if (temp.right != null) queue.add(temp.right);
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        BinaryTreeLeftView tree = new BinaryTreeLeftView();
+        tree.root = new TreeNode(1);
+        tree.root.left = new TreeNode(2);
+        tree.root.right = new TreeNode(3);
+        tree.root.left.left = new TreeNode(4);
+        tree.root.left.right = new TreeNode(5);
+
+        tree.leftView(tree.root);
+    }
+}
+---------------------------------------------
+
+import java.util.LinkedList;
+import java.util.Queue;
+
+public class BinaryTreeRightView {
+    TreeNode root;
+
+    public void rightView(TreeNode node) {
+        if (node == null) return;
+        Queue<TreeNode> queue = new LinkedList<>();
+        queue.add(node);
+
+        while (!queue.isEmpty()) {
+            int n = queue.size();
+
+            for (int i = 1; i <= n; i++) {
+                TreeNode temp = queue.poll();
+
+                if (i == n) System.out.print(temp.data + " ");
+
+                if (temp.left != null) queue.add(temp.left);
+                if (temp.right != null) queue.add(temp.right);
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        BinaryTreeRightView tree = new BinaryTreeRightView();
+        tree.root = new TreeNode(1);
+        tree.root.left = new TreeNode(2);
+        tree.root.right = new TreeNode(3);
+        tree.root.left.left = new TreeNode(4);
+        tree.root.left.right = new TreeNode(5);
+
+        tree.rightView(tree.root);
+    }
+}

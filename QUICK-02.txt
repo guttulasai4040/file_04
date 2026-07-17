@@ -1,0 +1,125 @@
+jobs@plavaga.com
+@cyware.com
+
+
+resume, 
+email script 
+call script
+linkedin script
+java cooncepts multi- threading
+
+Data therory 
+coding - tai acamdemy 
+
+
+
+
+
+frog jump => https://www.youtube.com/shorts/te_Ntbcu_i0
+
+
+------------------------------------
+
+
+
+The key components of Spring Boot are listed below:
+
+Spring Boot starters
+Auto-configuration
+Spring Boot Actuator
+Spring Boot CLI
+Embedded Servers
+
+
+------------------------------------------------
+
+@SpringBootApplication = @Configuration + @EnableAutoConfiguration + @ComponentScan 
+
+
+-------------------------------------------------
+
+Spring Initializer is a tool that helps us to create skeleton of spring boot project or project structure by providing a maven or gradle file to build the application. It set up the framework from scratch.
+
+
+--------------
+
+ Most used CLI commands are:
+
+-run
+-test
+-jar
+-war
+--init
+-help
+
+-----------------------------------------
+some basic annotations in spring boot 
+
+1. @springBootApplication 
+2. @Configuration
+3. @component
+4. @RestController
+5. @RequestMapping 
+
+
+------------------------------------------
+
+ Can we disable the default web server in the Spring Boot application?
+
+we need to set the server.port property to "-1" in the application's application.properties file.
+
+--------------------------------------
+How to disable a specific auto-configuration class?
+
+we can use the @EnableAutoConfiguration annotation with the " exclude" attribute.
+
+---------------
+
+Spring Data is a powerful framework that can be used to develop data-oriented applications. It aims to simplify the development of data-centric applications by offering abstractions, utilities, and integration with various data sources.
+
+--------------------------------------------
+
+Bean wiring is a mechanism in Spring that is used to manage the dependencies between beans. It allows Spring to inject collaborating beans into each other. There are two types of Bean Wiring:
+
+Autowiring
+Manual wiring
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+

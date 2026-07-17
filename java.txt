@@ -1,0 +1,429 @@
+9,30 to 38,41,44,46(imp),61(imp), 63,66,77 to 79, 83, 84(imp)
+92 to 99, 
+
+interface Code 
+________________________________________________________________________
+
+
+// Java Program to demonstrate use of Encapsulation
+import java.io.*;
+class Person {
+    private String Name;
+    private int age;
+    public String getName() { return Name; }
+    public void setName(String Name) { this.Name = Name; }
+    public int getAge() { return age; }
+    public void setAge(int age) { this.age = age; }
+}
+// Driver class
+class GFG {
+    // main function
+    public static void main(String[] args)
+    {
+        Person p = new Person();
+        p.setName("Rohan");
+        p.setAge(29);
+        System.out.println("Name is " + p.getName());
+        System.out.println("Age is " + p.getAge());
+    }
+}
+------------------------------------------------------
+java features => Simple. platform independent, intrepreted, secure, distributed, Robust, Object-oriented, portable etc. 
+
+Multithreaded: deal with multiple tasks at once by defining multiple threads
+________
+
+Name some primitive data types.
+byte, short, int, long, float, double, char, boolean
+
+Non-Primitive Data Type: Strings ,Array,Class
+,Object,Interface
+
+_________________
+
+person => java code(file) => complier(javac) => byte code => jvm(psvm) => output 
+
+______________
+What are the main pillars of OOP?
+
+Encapsulation
+
+Inheritance
+
+Polymorphism
+
+Abstraction
+_________________
+
+What are the types of constructors in Java?
+
+Default constructor
+
+Parameterized constructor
+
+______________
+
+method overloading => Same method name with different parameters.
+
+method overriding => Child class redefining a parent class method.
+_______________
+
+What is polymorphism?
+Ability to take many forms (method overloading and overriding).
+
+31. What is abstraction?
+Hiding implementation details and showing only functionality.
+
+32. What is an interface?
+A blueprint of a class with abstract methods.
+
+What is encapsulation?
+Wrapping data (variables) and code (methods) together
+
+What access modifier is used for encapsulation?
+private
+
+
+What is Encapsulation?
+Wrapping data (variables) and methods into a single unit (class).
+
+12. How is Encapsulation achieved in Java?
+By using private variables and public getter/setter methods.
+
+______________________
+What is the super keyword?
+Refers to the parent class object.
+
+What is final keyword?
+Used to make a variable constant, prevent method overriding, and inheritance.
+
+What is garbage collection?
+Automatic removal of unused objects.
+
+ What is String Pool?
+A special area in heap memory where string literals are stored.
+
+57. What is StringBuilder?
+A mutable sequence of characters (faster, not thread-safe).
+
+58. What is StringBuffer?
+A thread-safe, mutable sequence of characters.
+
+59. What is the difference between StringBuilder and StringBuffer?
+StringBuffer is synchronized, StringBuilder is not.
+
+. What is try-catch block?
+Used to handle exceptions.
+
+62. What is checked exception?
+Checked at compile time (e.g., IOException).
+
+63. What is unchecked exception?
+Checked at runtime (e.g., NullPointerException).
+
+. What is a wrapper class?
+Classes that convert primitives into objects (e.g., Integer, Double).
+
+72. Name some wrapper classes.
+Integer, Double, Character, Boolean
+
+Difference between interface and abstract class?
+Interface can have only abstract methods (till Java 7), abstract class can have both.
+
+25. What is type casting in Java?
+Converting one data type into another.
+
+
+21. Does Java support multiple inheritance?
+No, through classes — but multiple inheritance is supported using interfaces.
+
+______________
+
+37. What are access modifiers?
+Keywords that set visibility (scope) of classes, methods, and fields.
+
+38. List of access modifiers:
+
+private
+
+default (package-private)
+
+protected
+
+public
+
+39. What is private access?
+Accessible only within the class.
+
+40. What is public access?
+Accessible from anywhere.
+
+41. What is protected access?
+Accessible within the package and in subclasses.
+
+42. What is default access?
+Accessible only within the package.
+
+43. Can a class be private?
+Only inner classes can be private.
+
+____________________________________________-
+
+== checks reference, .equals() checks content.
+
+No, Strings are immutable.
+
+What is String Pool?
+A special area in heap memory where string literals are stored.
+
+
+What is checked exception?
+Checked at compile time (e.g., IOException).
+
+63. What is unchecked exception?
+Checked at runtime (e.g., NullPointerException).
+
+
+ What is try-catch block?
+Used to handle exceptions.
+
+
+What is a wrapper class?
+Classes that convert primitives into objects (e.g., Integer, Double).
+
+___________________________________________________________
+
+
+
+for (int i = 0; i <= 100; i += 10) {
+  System.out.println(i);
+} 
+______________________________________________________
+for (int i = 0; i <= 10; i = i + 2) {
+  System.out.println(i);
+}
+
+-----------------------------------------------------
+
+_____________________________________________________________________________________________________________________
+
+JIT stands for (Just-in-Time) compiler is a part of JRE(Java Runtime Environment), it is used for better performance of the Java applications during run-time
+
+
+________________________________________
+
+
+JDK: JDK stands for Java Development Kit which provides the environment to develop and execute Java programs.
+
+--------------------
+not in Java are => Pointers, not support Multiple Inheritance
+
+-----------------
+
+A Java String Pool is a place in heap memory where all the strings defined in the program are stored
+
+--------------------
+
+String args[]: It stores Java command-line arguments and is an array of type java.lang.String class.
+
+--------------------
+
+Wrapper, in general, is referred to a larger entity that encapsulates a smaller entity.
+
+Java contains 8 wrapper classes. They are Boolean, Byte, Short, Integer, Character, Long, Float, and Double.
+
+
+----------------------------------------
+
+The default value for object types (classes, interfaces, and arrays) is null.
+
+
+
+_______________________________________
+
+Instance Variable 
+1. Declared outside the method
+2. Has a default value.
+
+Local Variable
+1. Declared within the method.    
+2. NO default value
+
+---------------------------------------
+
+Class Variable and static variable :  Class Variable variable can be declared anywhere at the class level using the keyword static. These variables can only have one value when applied to various objects. 
+
+
+--------------------------------------------
+
+An I/O filter also defined as an Input Output filter is an object that reads from one stream and writes data to input and output sources. It used java.io package to use this filter.
+
+
+_______________________________________________
+
+
+There are two methods to take input from the console in Java mentioned below:
+
+1. Using Command line argument
+2. Using Buffered Reader Class
+3. Using Console Class
+4. Using Scanner Class
+
+---------------------------------------------
+
+print, println, and printf all are used for printing the elements but print prints all the elements and the cursor remains in the same line. println shifts the cursor to next line. And with printf we can use format identifiers too.
+
+
+-----------------------------------------------
+
+Arithmetic Operators
+Unary Operators
+Assignment Operator
+Relational Operators
+Logical Operators
+Ternary Operator
+Bitwise Operators
+Shift Operators
+instance of operator
+
+
+-----------------------------------------------------
+
+The Dot operator in Java is used to access the instance variables and methods of class objects. It is also used to access classes and sub-packages from the package.
+
+-----------
+
+Arrays in Java are created in heap memory
+-------------
+
+Single-Dimensional Arrays
+Multi-Dimensional Arrays
+--------
+
+The clone() method creates a new array with its own memory but contains references to the same objects for non-primitive data types.
+
+1. clone() Method (Shallow Copy)
+2. System.arraycopy() Method (Deep Copy)
+3. Arrays.copyOf() Method (Creates New Array)
+---------
+
+A jagged Array in Java is just a two-dimensional array in which each row of the array can have a different length
+
+------------------------
+
+In Java, it is not possible to make a volatile. Volatile keywords in Java can only be applied to individual variables but not to arrays or collections.
+
+------------
+
+Inheritance
+Polymorphism
+Abstraction
+Encapsulation 
+
+------------------------------
+
+Class:
+A class is a blueprint or a template for creating objects. It defines the structure and behavior that objects of that class will possess. Think of a class as the design for a house – it specifies the number of rooms, windows, and doors, but it isn't an actual house. 
+A class in Java can contain:
+1. Fields (or instance variables): These are variables that hold the state or data of an object.
+2. Methods: These are functions that define the behavior or actions an object can perform.
+3. Constructors: Special methods used to initialize new objects of the class.
+
+
+----------------------
+
+An object is an instance of a class. It is a real-world entity that is created based on the blueprint provided by a class
+
+
+-------------------------------
+
+In Java, it is not possible to make a volatile. Volatile keywords in Java can only be applied to individual variables but not to arrays or collections.
+
+--------------------
+
+Paradigm literally means a pattern or a method. Programming paradigms are the methods to solve a program that is of four types namely, Imperative, logical, functional, and object-oriented. When objects are used as base entities upon which the methods are applied, encapsulation or inheritance functionalities are performed, it is known as an object-oriented paradigm.
+
+----------------------
+
+Class:
+A class is a blueprint or a template for creating objects. It defines the structure and behavior that objects of that class will possess. Think of a class as the design for a house – it specifies the number of rooms, windows, and doors, but it isn't an actual house. 
+A class in Java can contain:
+1. Fields (or instance variables): These are variables that hold the state or data of an object.
+2. Methods: These are functions that define the behavior or actions an object can perform.
+3. Constructors: Special methods used to initialize new objects of the class.
+
+
+----------------------
+
+An object is an instance of a class. It is a real-world entity that is created based on the blueprint provided by a class
+
+-------------------------------
+
+‘this’ is a keyword used to reference a variable that refers to the current object.
+
+_______________________
+Access Specifiers in Java help to restrict the scope of a class, constructor, variable, method, or data member. 
+
+Public
+Private
+Protected
+Default
+
+_____________________________________________
+
+Constructor is a special method that is used to initialize objects. The name of constructor is same as of the class.
+
+1. Default Constructor
+2. Parameterized Constructor
+
+
+Default Constructor: It is the type that does not accept any parameter value. It is used to set initial values for object attributes.
+
+Parameterized Constructor: It is the type of constructor that accepts parameters as arguments. These are used to assign values to instance variables during the initialization of objects.
+
+---------------------------------
+
+Data Encapsulation is the concept of OOPS properties and characteristics of the classes that The interface is binded together. Basically, it bundles data and methods that operate on that data within a single unit. Encapsulation is achieved by declaring the instance variables of a class as private, which means they can only be accessed within the class.
+
+Featues: 
+
+Data Hiding
+Increased flexiblity
+re-use
+test code- easy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,416 @@
+1. Arrays
+
+3. Strings
+
+5. Recursion 
+
+9. Greedy Algorithms
+10. Heap / Priority Queue
+
+15. Trie (Prefix Tree)
+
+
+
+--------------------------------------------------------------------------
+
+Number of Islands variation
+Bulb Switch
+Round 1:
+Binary Tree Upside Down, unable to remember the other question
+Round 2:
+Heap question, Min K products between two sorted arrays.
+
+------------------
+https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/description/
+https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable/description/
+
+-------
+
+https://leetcode.com/problems/number-of-islands/
+Was able to solve this one
+
+https://leetcode.com/problems/house-robber-ii/description/
+Was able to come up with partial dp solution before time got over.
+
+-----------------
+https://leetcode.com/problems/min-stack/description/ {focus was to get to most optimal solution which is without extra space}
+
+https://leetcode.com/problems/delete-node-in-a-linked-list/description/
+
+https://leetcode.com/problems/trapping-rain-water/description/
+
+https://leetcode.com/problems/two-sum/description/
+
+https://leetcode.com/problems/binary-tree-level-order-traversal/
+------------------
+min path sum
+toposort
+
+--------------
+
+I was given a LeetCode Hard-level question — the Russian Doll Envelopes problem.
+
+ Longest Increasing Subsequence (LIS)
+
+--------------------
+#Question 1: Find the number of negative integers in an m x n matrix sorted in decreasing order (rows & columns).
+
+#Question 2: Design a data structure that supports insert, delete, and getRandom in O(1)
+
+----------
+Check if a given linked list is a palindrome.
+
+--------
+Round 1:
+2 DSA Questions:
+https://leetcode.com/problems/max-consecutive-ones-iii/description/
+https://leetcode.com/problems/rotting-oranges/
+Exact same question was asked.
+
+Round 2:
+https://leetcode.com/problems/word-ladder/description/
+I was asked to print one of the shortest sequence as well.
+
+----------
+Question 1: Variation of Maximum Falling Path Sum
+Question 2: Variation of Rotten Oranges
+
+---------
+Question 1: Count all the number of uni-valued subtrees
+Question 2: Search in a Rotated Sorted Array
+
+--------------
+Q1: Given x, make x zero by picking elements from start/end of array → minimize elements (LeetCode problem).
+
+Q2: Detect cycle in a graph
+
+
+-----------
+
+https://leetcode.com/problems/max-consecutive-ones-iii/ ** ✅
+https://leetcode.com/problems/maximum-profit-in-job-scheduling/ ** ✅✅
+https://leetcode.com/problems/task-scheduler/description/ ✅
+https://leetcode.com/problems/basic-calculator/description/ ✅
+https://leetcode.com/problems/reconstruct-itinerary/description/ ** ✅
+https://leetcode.com/problems/remove-k-digits/description/ ✅
+https://leetcode.com/problems/all-oone-data-structure/description/ ✅
+https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/description/ ** ✅
+https://leetcode.com/problems/remove-duplicate-letters/description/ ✅
+https://leetcode.com/problems/row-with-maximum-ones/description/ ✅
+https://leetcode.com/problems/group-anagrams ✅
+https://leetcode.com/problems/find-median-from-data-stream/description/ ** ✅
+https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/description/
+https://leetcode.com/problems/making-a-large-island/description/
+https://leetcode.com/problems/number-of-islands/ ✅
+https://leetcode.com/problems/sliding-window-maximum/ ** ✅
+https://leetcode.com/problems/rotting-oranges/description/ ✅
+https://leetcode.com/problems/gas-station/description/ ✅
+https://leetcode.com/problems/lfu-cache/description/
+https://leetcode.com/problems/bus-routes/description/
+https://leetcode.com/problems/evaluate-division/description/ ** ✅
+https://leetcode.com/problems/longest-happy-prefix/description/
+https://leetcode.com/problems/first-missing-positive/description/ ✅
+https://leetcode.com/problems/trapping-rain-water/description/ ✅
+https://leetcode.com/problems/course-schedule-ii/ ✅
+https://leetcode.com/problems/koko-eating-bananas/** ✅
+https://leetcode.com/problems/next-permutation/description/ ✅
+https://leetcode.com/problems/pacific-atlantic-water-flow/description/ ***✅
+https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/description/
+https://leetcode.com/problems/group-anagrams/description/ ✅
+https://leetcode.com/problems/maximum-tastiness-of-candy-basket/description/
+https://leetcode.com/problems/concatenated-words ✅
+https://leetcode.com/problems/insert-delete-getrandom-o1/description/ ✅
+https://leetcode.com/problems/design-twitter/description/ ✅
+https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/description/ ✅
+https://leetcode.com/problems/word-ladder/description/
+https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/description/ ✅
+https://leetcode.com/problems/remove-k-digits/description/ ✅
+https://leetcode.com/problems/magnetic-force-between-two-balls/description/ ✅
+https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/description/ ✅
+https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/description/
+https://leetcode.com/problems/asteroid-collision/description/ ✅
+https://leetcode.com/problems/boats-to-save-people/ ✅
+https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles/description/
+https://leetcode.com/problems/minimize-max-distance-to-gas-station/description/
+
+
+
+
+
+-------------------
+Longest subarray with unique characters (disguised in a story)
+Word ladde
+
+
+---------
+
+Minimum Fuel Cost to Report to the Capital
+---------
+Alien Dictionary, where I had to determine the order of characters in an alien language based on a given dictionary of words
+
+The second problem was very similar to Word Ladder II, where the goal was to find all the shortest transformation sequences from a start word to an end word.
+
+---------
+I was recently interviewed by Amazon—specifically, for SDE-1 on October 31, 2025. I've attached the questions below .
+
+Given an array of integers, temperatures, that represents daily temperatures, return an array, output, where each element, output[i], indicates the number of days you need to wait after the day to experience a warmer temperature if there is no future day with a higher temperature, set output[i] to 0.
+input temp : 30 60 90
+output : 1 1 0
+Given a car with an unlimited gas tank and two arrays, gas and cost, where cost[i] is the gas needed to go from station i to i+1, find the starting index in gas from which you can complete a full loop, collecting gas[i] and spending cost[i] at each station. Start with an empty tank. Return -1 if it's not possible; otherwise, return the unique index.
+Example:
+• gas: 1 2 3 4 5
+• cost: 3 4 5 1 2
+• Output: Index 3
+
+----------
+DSA
+Given a Binary 2D matrix, where each row is sorted. Find the row which has the maximum number of ones.
+Group Anagrams LeetCode-49.
+
+----------
+BFS on a grid → Similar to Rotting Oranges
+
+Find longest path in a graph (Similar to https://leetcode.com/problems/binary-tree-maximum-path-sum/description/ ) but here it was a graph instead of binary tree.
+
+
+-----------
+
+1️⃣ Find the Celebrity
+https://leetcode.com/problems/find-the-celebrity/
+
+2️⃣ Median from Data Stream
+https://leetcode.com/problems/find-median-from-data-stream/description/
+
+--------
+
+1️⃣ String Value Sum – Given a lowercase string, assign vowels a value of 1 and consonants a value of 2, then return the total sum.
+2️⃣ CamelCase Variable Validation – You’re given a list of lowercase words; check if a variable name written in CamelCase can be formed using those words.
+3️⃣ Word Occurrence in Matrix – Count how many times a given word appears in a 2D grid of letters across rows, columns, and diagonals.
+4️⃣ Longest Possible Palindrome – From a given string, form the longest palindrome possible using its characters; if multiple exist, return the lexicographically smallest one.
+
+-------
+Longest Substring Without Repeating Characters
+
+Round 1(DSA): Find the length of the longest sub-array whose elements sum to a value less than or equal to k. A sub-array is defined as a continuous block of elements from the original array.
+
+
+
+------------------
+1️⃣ Locker Problem:
+
+There are 100 lockers, all initially closed. You toggle the state of lockers on every i-th pass (e.g., on the 1st pass toggle all, on the 2nd toggle every 2nd, etc.).
+Which lockers remain open in the end?
+
+Solution: Lockers with perfect square numbers remain open.
+
+Complexity: O(√n)
+
+2️⃣ Phone Keypad Matching Problem:
+
+Given a phone number and a list of words, return which words correspond to the same number using classic T9 letter mapping.
+Example:
+
+Input: 54653346, [careers, linkedin, hiring, interview, linked]
+Output: [linkedin]
+
+
+Given an array of integers, temperatures, that represents daily temperatures, return an array, output, where each element, output[i], indicates the number of days you need to wait after the day to experience a warmer temperature if there is no future day with a higher temperature, set output[i] to 0.
+input temp : 30 60 90
+output : 1 1 0
+Given a car with an unlimited gas tank and two arrays, gas and cost, where cost[i] is the gas needed to go from station i to i+1, find the starting index in gas from which you can complete a full loop, collecting gas[i] and spending cost[i] at each station. Start with an empty tank. Return -1 if it's not possible; otherwise, return the unique index.
+Example:
+• gas: 1 2 3 4 5
+• cost: 3 4 5 1 2
+• Output: Index 3
+
+--------------
+
+Generate all valid parentheses
+Binary search variant in a 2D matrix
+45° and 90° rotation of a 2D matrix
+Group Anagrams
+
+Lexicographically smallest string after k adjacent swaps
+Find the length of the longest subarray containing all distinct elements
+Some variant of Kadane’s Algorithm
+
+
+
+https://leetcode.com/problems/nested-list-weight-sum-ii/description/
+
+Q1 - Find depth of a binary tree.
+
+Q2 - Given the standard mapping from English letters to digits on a phone keypad (1 → "" 2 -> a,b,c 3 -> d,e,f 4 -> g,h,i 5 -> j,k,l 6 -> m,n,o 7 -> p,q,r,s 8 -> t,u,v 9 -> w,x,y,z),
+
+ It is similar to Letter Combinations of Phone number question in Leetcode
+
+
+
+
+
+
+-------------------------------------------------
+NeetCode-150
+
+lc 75
+
+top 100 liked
+
+top 150 
+
+---------------------------------------------------------
+Strivers => 
+
+1. Striver AtoZ sheet
+
+2. 79 sheet
+
+3. SDE sheet
+
+4. Blind Sheet
+
+
+------------------------------------------------
+
+1. Jump Game-1 to 7(lc)
+
+2. Guess Word(Lc)
+
+3. symmetric tree
+
+4. Gas Stations
+
+5. No of islands (8 directions)
+
+6. meeting in room
+
+7. Question 1 : Given a binary search tree, modify it so that the in-order traversal can return an array of the values of the nodes in non increasing order.
+
+8. Question 2 : Given an array of product ids, you had to return the minimum length of a subarray that contains at least k distinct elements, along with the starting and ending index.
+
+9. "Search in rotated sorted array", "Minimum coins" problems. Path Sum III, Word Ladder, Next Greater Element
+
+
+10. 2177. Find Three Consecutive Integers That Sum to a Given Number
+
+11. 2240. Number of Ways to Buy Pens and Pencils
+
+12. Reverse a linked list
+
+13. Q1. Given an array of strings strs, group the anagrams together. You may return the answer in any order.
+
+14. Given an array of integers, find the maximum difference between any two elements such that the larger element appears after the smaller number.
+
+15. https://leetcode.com/problems/house-robber-iii/description/
+
+
+16. https://leetcode.com/problems/word-ladder/description/
+
+17. question 1: https://leetcode.com/problems/remove-zero-sum-consecutive-nodes-from-linked-list/description/
+
+
+18. question 2: https://leetcode.com/problems/course-schedule-ii/description/
+
+19. LeetCode 263 – Ugly Number
+
+20. Height of trees
+
+21. Q1 -> https://leetcode.com/problems/find-a-safe-walk-through-a-grid/description/
+ 
+
+22. Q2 -> https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/description/
+
+23. bar raiser 
+
+24. Problem 1: Rotate a linked list by n nodes.
+
+25. Problem 2: Find the maximum sum subarray in a given array.
+
+26. Problem 1: Check if a graph is bipartite.
+(Given a list of key–value pairs representing nodes, determine if we can divide them into two groups such that no key–value pair belongs to the same group.)
+
+2️7. Problem 2: Given logs with function name, start time, and end time — find
+
+28. Problem 1: The Celebrity Problem.
+(Given a matrix of people, find if there’s a person who is known by everyone but doesn’t know anyone.)
+
+29. Problem 2: Given a list of 0’s and 1’s where some 0’s can be flipped to 1’s, find the maximum length of consecutive 1’s that can be formed.
+
+30. Given a circular array, you keep on removing the Kth element, what will be the last element remaining.
+
+
+
+
+31. Largest Rectangular Area in a Histogram (LeetCode Hard)
+
+32. Number of Subarrays Having Product Less Than K (LeetCode Medium)
+
+33. LeetCode: Partition Array Into Two Arrays to Minimize Sum Difference
+
+34. 3206. Alternating Groups I
+
+35. A variation of Diameter of Binary Tree
+
+36. A Matrix problem involving Heaps
+
+37. Clone a Graph 
+
+
+38. Next Palindromic Number.
+
+39.  Two Sum
+Search in Rotated Sorted Array
+Set Matrix Zeroes
+Few general questions around distributed systems concepts
+Round 2 (DSA)
+First Missing Positive - Had tough time solving this one.
+Burst Balloons
+Longest Increasing Path in a Matrix
+
+40.  shortest word distance 
+     meeting rooms- 2
+     word search -2
+     sliding window maxium 
+
+41. Merge k sorted Arrays 
+    merge two sorted Arrays
+
+42. word Break
+    combiniation Sum-2
+
+43. https://leetcode.com/problems/rectangle-area/description/
+    https://leetcode.com/problems/minimum-area-rectangle-ii/description/
+    https://leetcode.com/problems/minimum-area-rectangle/description/
+    https://leetcode.com/problems/separate-squares-i/description/
+
+
+44. implement LRU Cache, house Robber, Alien Dictionary, Word Ladder II, 
+
+45. https://leetcode.com/problems/min-stack/
+
+46. 1. https://leetcode.com/problems/accounts-merge
+
+2. variation of Meeting rooms - Find minimum meeting rooms
+
+
+47. Word Break :-
+https://leetcode.com/problems/word-break/description/
+
+48.   Gas Station, Car Fleet, and Escape the Spreading Fire.
+      Largest Subtree Sum for Each Vertex of a Given N-ary Tree.
+
+49.   Permutation in String, 
+Number of Subsequences That Satisfy the Given Sum Condition
+Maximal Rectangle
+
+50. Minimum Falling Path Sum, Valid Paranthesis Checker
+
+
+
+
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+

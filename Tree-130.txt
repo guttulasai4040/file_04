@@ -1,0 +1,160 @@
+
+
+LCA - 9 * 3 (27)
+
+maxmium width of binary Tree  -  30 
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+100. Same Tree
+67.3%
+Easy
+
+101. Symmetric Tree
+61.3%
+Easy
+
+104. Maximum Depth of Binary Tree
+78.2%
+Easy
+
+108. Convert Sorted Array to Binary Search Tree
+75.6%
+Easy
+
+110. Balanced Binary Tree
+58.5%
+Easy
+
+111. Minimum Depth of Binary Tree
+53.1%
+Easy
+
+112. Path Sum
+55.1%
+Easy
+
+144. Binary Tree Preorder Traversal
+75.9%
+Easy
+
+145. Binary Tree Postorder Traversal
+78.3%
+Easy
+
+222. Count Complete Tree Nodes
+72.8%
+Easy
+
+226. Invert Binary Tree
+80.1%
+Easy
+
+257. Binary Tree Paths
+68.8%
+Easy
+
+404. Sum of Left Leaves
+62.8%
+Easy
+
+501. Find Mode in Binary Search Tree
+59.0%
+Easy
+
+530. Minimum Absolute Difference in BST
+59.4%
+Easy
+
+543. Diameter of Binary Tree
+65.6%
+Easy
+
+559. Maximum Depth of N-ary Tree
+73.6%
+Easy
+
+563. Binary Tree Tilt
+65.9%
+Easy
+
+572. Subtree of Another Tree
+51.7%
+Easy
+
+589. N-ary Tree Preorder Traversal
+76.8%
+Easy
+
+590. N-ary Tree Postorder Traversal
+81.1%
+Easy
+
+617. Merge Two Binary Trees
+79.1%
+Easy
+
+637. Average of Levels in Binary Tree
+75.0%
+Easy
+
+653. Two Sum IV - Input is a BST
+63.4%
+Easy
+
+671. Second Minimum Node In a Binary Tree
+46.2%
+Easy
+
+700. Search in a Binary Search Tree
+82.7%
+Easy
+
+703. Kth Largest Element in a Stream
+61.1%
+Easy
+
+783. Minimum Distance Between BST Nodes
+61.4%
+Easy
+
+872. Leaf-Similar Trees
+70.2%
+Easy
+
+897. Increasing Order Search Tree
+79.0%
+Easy
+
+938. Range Sum of BST
+87.6%
+Easy
+
+965. Univalued Binary Tree
+73.1%
+Easy
+
+993. Cousins in Binary Tree
+59.4%
+Easy
+
+1022. Sum of Root To Leaf Binary Numbers
+76.6%
+Easy
+
+1379. Find a Corresponding Node of a Binary Tree in a Clone of That Tree
+85.9%
+Easy
+
+2236. Root Equals Sum of Children
+85.0%
+Easy
+
+2331. Evaluate Boolean Binary Tree
+82.4%
+Easy
+

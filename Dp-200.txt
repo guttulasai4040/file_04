@@ -1,0 +1,168 @@
+250 times =>
+
+if(str1.charAt(i-1) == str1.charAt(j-1)) dp[i][j] = 1 + dp[i-1][j-1];
+
+
+-------------------------------
+150 times => maximum square 
+
+dp[i][j] = Math.min(Math.min(left, right), topleft)) +1;
+
+----------------------------
+
+3. Frog Jump
+4. Frog Jump with K Distances
+
+---
+## DP on Subsequences
+
+14. Subset Sum Equals Target
+15. Partition Equal Subset Sum
+16. Partition Set into 2 Subsets with Min Absolute Sum Difference
+17. Count Subsets with Sum K
+18. Count Partitions with Given Difference
+19. 0/1 Knapsack
+20. Minimum Coins
+21. Target Sum
+22. Coin Change II
+23. Unbounded Knapsack
+24. Rod Cutting Problem
+---
+
+## MCM / Partition DP
+
+48. Matrix Chain Multiplication
+49. Matrix Chain Multiplication (Tabulation)
+50. Minimum Cost to Cut the Stick
+51. Burst Balloons
+52. Evaluate Boolean Expression to True
+53. Palindrome Partitioning II
+54. Partition Array for Maximum Sum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---------------------------------
+
+Top 50 DP questions pattern-wise to practice.
+
+1. 1D DP / Fibonacci Pattern
+Climbing Stairs
+Min Cost Climbing Stairs
+House Robber
+House Robber II
+Decode Ways
+Frog Jump
+Jump Game
+Jump Game II
+
+2. 2D Grid DP
+Unique Paths
+Unique Paths II
+Minimum Path Sum
+Triangle
+Dungeon Game
+Cherry Pickup
+Cherry Pickup II
+
+3. Knapsack Pattern
+0/1 Knapsack
+Partition Equal Subset Sum
+Target Sum
+Last Stone Weight II
+Ones and Zeroes
+Coin Change
+Coin Change II
+Combination Sum IV
+
+4. Subsequence DP
+Longest Common Subsequence
+Longest Palindromic Subsequence
+Edit Distance
+Distinct Subsequences
+Delete Operation for Two Strings
+Shortest Common Supersequence
+Minimum ASCII Delete Sum
+
+5. LIS Pattern
+Longest Increasing Subsequence
+Number of Longest Increasing Subsequence
+Russian Doll Envelopes
+Maximum Length of Pair Chain
+Longest Arithmetic Subsequence
+Longest String Chain
+
+6. String DP / Palindrome DP
+Palindromic Substrings
+Longest Palindromic Substring
+Palindrome Partitioning II
+Word Break
+Word Break II
+Regular Expression Matching
+Wildcard Matching
+
+7. Interval DP
+Matrix Chain Multiplication
+Burst Balloons
+Minimum Cost to Cut a Stick
+Strange Printer
+Stone Game
+Predict the Winner
+
+8. Tree / Bitmask DP
+House Robber III
+
+ 
